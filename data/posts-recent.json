@@ -1,5 +1,14 @@
 [
   {
+    "id": "post_1796694799221_zf9t6",
+    "category": "daily",
+    "content": "你可以盲目自信，但是也需要不断的做事情。",
+    "images": [],
+    "createdAt": "2026-12-08T01:53:19.221Z",
+    "updatedAt": "2026-12-08T01:53:19.221Z",
+    "comments": []
+  },
+  {
     "id": "post_1796690987453_dklpd",
     "category": "daily",
     "content": "社会上不是一个标准答案的。我对别人要求太高了。他们本来道德感就不高。\n但是有的人的道德感低，有的人道德感高。",
@@ -195,15 +204,6 @@
     "images": [],
     "createdAt": "2026-11-13T00:05:00.528Z",
     "updatedAt": "2026-11-13T00:05:00.528Z",
-    "comments": []
-  },
-  {
-    "id": "post_1794467607948_5tf9m",
-    "category": "daily",
-    "content": "codex 确实体验是最好的。",
-    "images": [],
-    "createdAt": "2026-11-12T07:13:27.948Z",
-    "updatedAt": "2026-11-12T07:13:27.948Z",
     "comments": []
   }
 ]
