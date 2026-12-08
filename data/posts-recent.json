@@ -1,5 +1,14 @@
 [
   {
+    "id": "post_1796695006003_7rrd4",
+    "category": "daily",
+    "content": "你把自己生活过好，就是对家人最好的保护。",
+    "images": [],
+    "createdAt": "2026-12-08T01:56:46.003Z",
+    "updatedAt": "2026-12-08T01:56:46.003Z",
+    "comments": []
+  },
+  {
     "id": "post_1796694799221_zf9t6",
     "category": "daily",
     "content": "你可以盲目自信，但是也需要不断的做事情。",
@@ -195,15 +204,6 @@
     "images": [],
     "createdAt": "2026-11-16T03:27:22.371Z",
     "updatedAt": "2026-11-16T03:30:11.041Z",
-    "comments": []
-  },
-  {
-    "id": "post_1794528300528_afzzf",
-    "category": "daily",
-    "content": "担当大事，全在明强二字\n辨别是非是明。\n自胜谓之强。",
-    "images": [],
-    "createdAt": "2026-11-13T00:05:00.528Z",
-    "updatedAt": "2026-11-13T00:05:00.528Z",
     "comments": []
   }
 ]
