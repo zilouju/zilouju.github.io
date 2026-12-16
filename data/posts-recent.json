@@ -1,5 +1,14 @@
 [
   {
+    "id": "post_1797415723818_8g24t",
+    "category": "daily",
+    "content": "真的运气会变差",
+    "images": [],
+    "createdAt": "2026-12-16T10:08:43.818Z",
+    "updatedAt": "2026-12-16T10:08:43.818Z",
+    "comments": []
+  },
+  {
     "id": "post_1796811086926_wpt8i",
     "category": "daily",
     "content": "我觉得 真的运气会变好。",
@@ -195,15 +204,6 @@
     "images": [],
     "createdAt": "2026-11-16T06:37:24.477Z",
     "updatedAt": "2026-11-16T06:37:24.477Z",
-    "comments": []
-  },
-  {
-    "id": "post_1794800209115_xhy59",
-    "category": "daily",
-    "content": "市场是没有理性的，只会疯狂。\n而且只要有基础就可以继续上场。\n市场会存在个人崇拜，这个不是无理由的。而是有理由的个人崇拜。\n这个是我判断失败了。",
-    "images": [],
-    "createdAt": "2026-11-16T03:36:49.115Z",
-    "updatedAt": "2026-11-16T03:38:46.929Z",
     "comments": []
   }
 ]
