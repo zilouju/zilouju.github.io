@@ -1,5 +1,14 @@
 [
   {
+    "id": "post_1798107843833_juyqc",
+    "category": "daily",
+    "content": "丑陋的开始做方向对的事情不可耻，可耻的是知道方向正确，但是不做。",
+    "images": [],
+    "createdAt": "2026-12-24T10:24:03.833Z",
+    "updatedAt": "2026-12-24T10:24:03.833Z",
+    "comments": []
+  },
+  {
     "id": "post_1798023473465_ssxwy",
     "category": "daily",
     "content": "没有逻辑 没关系，对的上就可以。",
@@ -188,15 +197,6 @@
     "images": [],
     "createdAt": "2026-11-24T03:31:30.767Z",
     "updatedAt": "2026-11-24T03:31:30.767Z",
-    "comments": []
-  },
-  {
-    "id": "post_1795401873517_yeadx",
-    "category": "daily",
-    "content": "悟已往之不谏，知来者之可追.\n往前走",
-    "images": [],
-    "createdAt": "2026-11-23T02:44:33.517Z",
-    "updatedAt": "2026-11-23T02:44:33.517Z",
     "comments": []
   }
 ]
